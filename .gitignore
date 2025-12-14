@@ -1,0 +1,32 @@
+#Python 
+
+__pycache__/
+*.pyc
+
+#Virtual envs 
+
+.venv/
+venv/
+
+#Jupyter 
+
+.ipynb_checkpoints/
+
+#Data 
+
+data/external/*
+data/raw/*
+data/processed/*
+!data/external/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Runtime artifacts
+logs/
+outputs/
+
+# OS 
+.DS_Store
+
+
+
